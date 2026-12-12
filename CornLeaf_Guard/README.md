@@ -23,6 +23,20 @@ CornLeaf_Guard_Streamlit/
 └── README.md
 ```
 
+## 👥 Anggota Tim & Kontribusi
+
+**Muhammad Fadil Assalim: Mengembangkan API FastAPI, middleware CORS/Ngrok, dan integrasi pipeline inferensi & Pelatihan model YOLOv11, eksperimentasi HSV thresholding, dan ekstraksi piksel mask.
+**Vira Septiani: Perancangan UI/UX responsif, dual-input handler (kamera/upload), dan Fetch API integration.
+**Bala Wardana Putra: Pengujian skenario penolakan non-daun, deployment Ngrok, dan penyusunan laporan/proposal.
+
+## 🚀 Fitur Utama
+
+* Deteksi penyakit daun jagung menggunakan YOLOv11.
+* Segmentasi lesi penyakit dengan HSV Color Thresholding.
+* API Backend responsif berbasis FastAPI.
+* Antarmuka frontend dual-input (Kamera & Unggah Gambar).
+
+## 🛠️ Cara Instalasi & Menjalankan Aplikasi
 ## Menjalankan lokal
 
 1. Buat virtual environment.
