@@ -167,21 +167,22 @@ Langkah deployment:
 Struktur utama aplikasi final:
 
 ```text
-Aplikasi_Jagung_Final/
-│
+CornLeaf_Guard_Streamlit/
 ├── streamlit_app.py
+├── backend/
+│   ├── __init__.py
+│   ├── model_loader.py
+│   └── image_processing.py
+├── frontend/
+│   ├── __init__.py
+│   ├── styles.py
+│   ├── components.py
+│   └── results.py
+├── models/
+│   └── best.pt
 ├── requirements.txt
 ├── packages.txt
-├── README.md
-│
-├── model_loader.py
-├── image_processing.py
-├── styles.py
-├── components.py
-├── results.py
-│
-└── models/
-    └── best.pt
+└── README.md
 ```
 
 Keterangan:
