@@ -17,7 +17,7 @@ CornLeaf_Guard_Streamlit/
 │   ├── components.py
 │   └── results.py
 ├── models/
-│   └── best.pt        # salin model YOLO milik Anda ke sini
+│   └── best.pt
 ├── requirements.txt
 ├── packages.txt
 └── README.md
@@ -47,9 +47,3 @@ CornLeaf_Guard_Streamlit/
 4. Deploy.
 
 `packages.txt` berisi paket sistem yang dibutuhkan OpenCV. Dockerfile FastAPI/uvicorn dari proyek lama tidak diperlukan untuk deployment Streamlit tunggal ini.
-
-## Catatan
-
-- File bobot `models/best.pt` tidak disertakan dalam arsip starter ini. Salin dari proyek lama Anda.
-- Kategori kerusakan dan ambang HSV dipertahankan sesuai implementasi Streamlit yang diberikan.
-- Uji aplikasi lokal terlebih dahulu dengan beberapa citra daun jagung sebelum deployment.
