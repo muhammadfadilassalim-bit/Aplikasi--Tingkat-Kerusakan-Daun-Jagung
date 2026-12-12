@@ -33,7 +33,6 @@ CornLeaf_Guard_Streamlit/
 
 * Deteksi penyakit daun jagung menggunakan YOLOv11.
 * Segmentasi lesi penyakit dengan HSV Color Thresholding.
-* API Backend responsif berbasis FastAPI.
 * Antarmuka frontend dual-input (Kamera & Unggah Gambar).
 
 ## 🛠️ Cara Instalasi & Menjalankan Aplikasi
