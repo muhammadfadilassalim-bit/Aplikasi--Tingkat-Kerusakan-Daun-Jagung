@@ -8,10 +8,10 @@ Aplikasi dikembangkan menggunakan Python dan Streamlit sehingga pengguna dapat m
 ## 🌐 Demo Aplikasi
 
 **Live Application:**  
-https://aplikasijagungfinal-5ckm3nblknjujwghaxomge.streamlit.app/
+https://cornleafguard-xt5n4bphstwutpz3dcr56y.streamlit.app/
 
 **GitHub Repository:**  
-https://github.com/muhammadfadilassalim-bit/Aplikasi--Tingkat-Kerusakan-Daun-Jagung/tree/main/Aplikasi_Jagung_Final
+https://github.com/muhammadfadilassalim-bit/Aplikasi--Tingkat-Kerusakan-Daun-Jagung/tree/main/CornLeaf_Guard
 
 ## ✨ Fitur Utama
 
